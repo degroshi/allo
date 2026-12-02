@@ -35,6 +35,9 @@ Changes
 Degroshi's copies of these fonts (made from this branch by Degroshi's
 scripts/fonts/allo-derivatives.py) also have Allo's stylistic sets ss02, ss03
 and ss04 on by default. There the serifed Í Ì Î Ï ... and Cyrillic І Ї kern
-as their plain forms do, as Allo already kerns the serifed I as I.
+as their plain forms do, as Allo already kerns the serifed I as I. In the
+variable copies the roundness axis (ROND) moves no width: its advance and
+kerning deltas are zero, so every glyph keeps its ROND 50 width at any ROND
+and a label can round without moving. The outlines vary as in Allo.
 
 How the additions are made: tools/cyrillic/README.md.
