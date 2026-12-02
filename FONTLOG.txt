@@ -1,0 +1,40 @@
+FONTLOG for Allo (branch degroshi-1.2 of degroshi/allo)
+=======================================================
+
+Allo is Josh Puckett's typeface, made from Inter. This branch is Allo 1.2.2
+with additions by Degroshi, under the same licence (SIL Open Font License 1.1,
+OFL.txt).
+
+
+Credits
+-------
+
+Glyph outlines adapted from Inter 4.1, © The Inter Project Authors, SIL OFL 1.1
+(https://github.com/rsms/inter).
+
+- Allo: Josh Puckett (https://joshpuckett.me), from Inter.
+- The Kazakh letters, Σ Ξ and ₨ below: Degroshi (https://github.com/degroshi).
+
+
+Changes
+-------
+
+2026-12  Rebased on Allo 1.2.2, which has its own Cyrillic and every currency
+         sign the 1.0 branch added, so this branch now adds only what 1.2.2
+         lacks, in every master and static:
+         - Kazakh Ғ ғ Қ қ Ң ң Ү ү Ұ ұ Һ һ Ә ә Ө ө, built from Allo 1.2's own
+           letters and parts (the tic of Ц ц, the bar of Đ, its crossbars);
+           Ә and ү adapted from Inter 4.1's drawings at Allo's stems and
+           rounding;
+         - Σ and Ξ, adapted from Inter 4.1's drawings; ₨ made of R and s.
+         Typed arrows (-> => <- ...) moved from clig to dlig, so typed text is
+         never rewritten.
+2026-11  (1.0 branch `degroshi`) Cyrillic, ₸ ₾ ₮ Σ and currency signs for
+         Allo 1.0, now superseded by Allo 1.2's own.
+
+Degroshi's copies of these fonts (made from this branch by Degroshi's
+scripts/fonts/allo-derivatives.py) also have Allo's stylistic sets ss02, ss03
+and ss04 on by default. There the serifed Í Ì Î Ï ... and Cyrillic І Ї kern
+as their plain forms do, as Allo already kerns the serifed I as I.
+
+How the additions are made: tools/cyrillic/README.md.
