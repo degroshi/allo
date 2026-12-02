@@ -95,6 +95,8 @@
       <string>Odieresis.ss05</string>
       <string>Odotbelow.ss05</string>
       <string>Ocircumflexdotbelow.ss05</string>
+      <string>uni04D8</string>
+      <string>uni04E8</string>
     </array>
     <key>public.kern1.Decyrillic</key>
     <array>
@@ -102,6 +104,7 @@
       <string>afii10021.BGR</string>
       <string>afii10040</string>
       <string>Shcha-cy</string>
+      <string>uni04A2</string>
     </array>
     <key>public.kern1.E</key>
     <array>
@@ -134,6 +137,8 @@
       <string>Edotbelow.ss05</string>
       <string>Ecircumflexdotbelow.ss05</string>
       <string>afii10023.ss05</string>
+      <string>Sigma</string>
+      <string>Xi</string>
     </array>
     <key>public.kern1.Ecyrillic</key>
     <array>
@@ -215,6 +220,7 @@
       <string>ldotbelow.ss05</string>
       <string>lcommaaccent.ss02.ss05</string>
       <string>exclamdown.case.ss05</string>
+      <string>uni04BA</string>
     </array>
     <key>public.kern1.H.dnom</key>
     <array>
@@ -266,6 +272,7 @@
       <string>kip</string>
       <string>afii10061</string>
       <string>Kcommaaccent.ss05</string>
+      <string>uni049A</string>
     </array>
     <key>public.kern1.L</key>
     <array>
@@ -328,6 +335,7 @@
       <string>afii10052</string>
       <string>Te-cy</string>
       <string>uni021A.ss05</string>
+      <string>uni0492</string>
     </array>
     <key>public.kern1.Uhorn</key>
     <array>
@@ -372,6 +380,8 @@
       <string>afii10062</string>
       <string>Ydieresis.ss05</string>
       <string>Ydotbelow.ss05</string>
+      <string>uni04AE</string>
+      <string>uni04B0</string>
     </array>
     <key>public.kern1.Z</key>
     <array>
@@ -441,6 +451,7 @@
       <string>adotbelow.ss05</string>
       <string>hdotbelow.ss05</string>
       <string>ncommaaccent.ss05</string>
+      <string>uni04BB</string>
     </array>
     <key>public.kern1.a.sups</key>
     <array>
@@ -692,6 +703,7 @@
       <string>kgreenlandic</string>
       <string>kjecyrillic</string>
       <string>kcommaaccent.ss05</string>
+      <string>uni049B</string>
     </array>
     <key>public.kern1.longs</key>
     <array>
@@ -705,6 +717,7 @@
       <string>tsecyrillic.BGR</string>
       <string>shchacyrillic</string>
       <string>shchacyrillic.BGR</string>
+      <string>uni04A3</string>
     </array>
     <key>public.kern1.nine</key>
     <array>
@@ -805,6 +818,8 @@
       <string>odieresis.ss05</string>
       <string>odotbelow.ss05</string>
       <string>ocircumflexdotbelow.ss05</string>
+      <string>uni04D9</string>
+      <string>uni04E9</string>
     </array>
     <key>public.kern1.o.sups</key>
     <array>
@@ -905,6 +920,7 @@
       <string>dzecyrillic</string>
       <string>vecyrillic</string>
       <string>scommaaccent.ss05</string>
+      <string>rupee</string>
     </array>
     <key>public.kern1.s.sups</key>
     <array>
@@ -969,6 +985,7 @@
       <string>gheupturncyrillic</string>
       <string>tecyrillic</string>
       <string>gjecyrillic</string>
+      <string>uni0493</string>
     </array>
     <key>public.kern1.tf</key>
     <array>
@@ -1081,6 +1098,8 @@
       <string>ushortcyrillic</string>
       <string>ydieresis.ss05</string>
       <string>ydotbelow.ss05</string>
+      <string>uni04AF</string>
+      <string>uni04B1</string>
     </array>
     <key>public.kern1.w</key>
     <array>
@@ -1303,6 +1322,11 @@
       <string>lcommaaccent.ss02.ss05</string>
       <string>exclamdown.case.ss05</string>
       <string>questiondown.case.ss05</string>
+      <string>uni049A</string>
+      <string>uni04A2</string>
+      <string>uni04BA</string>
+      <string>uni04BB</string>
+      <string>rupee</string>
     </array>
     <key>public.kern2.C</key>
     <array>
@@ -1361,11 +1385,14 @@
       <string>Odotbelow.ss05</string>
       <string>Ocircumflexdotbelow.ss05</string>
       <string>Ohorndotbelow.ss05</string>
+      <string>uni04D8</string>
+      <string>uni04E8</string>
     </array>
     <key>public.kern2.Dcroat</key>
     <array>
       <string>Dcroat</string>
       <string>Eth</string>
+      <string>uni0492</string>
     </array>
     <key>public.kern2.Elcyrillic</key>
     <array>
@@ -1478,6 +1505,8 @@
       <string>Ytilde</string>
       <string>Ydieresis.ss05</string>
       <string>Ydotbelow.ss05</string>
+      <string>uni04AE</string>
+      <string>uni04B0</string>
     </array>
     <key>public.kern2.Z</key>
     <array>
@@ -1772,6 +1801,9 @@
       <string>kjecyrillic</string>
       <string>ncommaaccent.ss05</string>
       <string>rcommaaccent.ss05</string>
+      <string>uni0493</string>
+      <string>uni049B</string>
+      <string>uni04A3</string>
     </array>
     <key>public.kern2.nine.1</key>
     <array>
@@ -1892,6 +1924,8 @@
       <string>odotbelow.ss05</string>
       <string>ocircumflexdotbelow.ss05</string>
       <string>ohorndotbelow.ss05</string>
+      <string>uni04D9</string>
+      <string>uni04E9</string>
     </array>
     <key>public.kern2.o.sups</key>
     <array>
@@ -2143,6 +2177,8 @@
       <string>ushortcyrillic</string>
       <string>ydieresis.ss05</string>
       <string>ydotbelow.ss05</string>
+      <string>uni04AF</string>
+      <string>uni04B1</string>
     </array>
     <key>public.kern2.w</key>
     <array>

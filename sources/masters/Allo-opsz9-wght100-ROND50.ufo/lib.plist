@@ -489,6 +489,26 @@
       <string>afii10053</string>
       <string>afii10051</string>
       <string>eth</string>
+      <string>Xi</string>
+      <string>Sigma</string>
+      <string>uni0492</string>
+      <string>uni0493</string>
+      <string>uni049A</string>
+      <string>uni049B</string>
+      <string>uni04A2</string>
+      <string>uni04A3</string>
+      <string>uni04AE</string>
+      <string>uni04AF</string>
+      <string>uni04B0</string>
+      <string>uni04B1</string>
+      <string>uni04BA</string>
+      <string>uni04BB</string>
+      <string>uni04D8</string>
+      <string>uni04D9</string>
+      <string>uni04E8</string>
+      <string>uni04E8.bar</string>
+      <string>uni04E9</string>
+      <string>uni04E9.bar</string>
       <string>theta</string>
       <string>becyrillic</string>
       <string>becyrillic.SRB</string>
@@ -559,6 +579,7 @@
       <string>lari</string>
       <string>baht</string>
       <string>bitcoin</string>
+      <string>rupee</string>
       <string>zero</string>
       <string>one</string>
       <string>one.foot</string>
@@ -1298,6 +1319,8 @@
       <string>base</string>
       <key>Shcha-cy</key>
       <string>base</string>
+      <key>Sigma</key>
+      <string>base</string>
       <key>Softsign-cy</key>
       <string>base</string>
       <key>T</key>
@@ -1373,6 +1396,8 @@
       <key>Wgrave</key>
       <string>base</string>
       <key>X</key>
+      <string>base</string>
+      <key>Xi</key>
       <string>base</string>
       <key>Y</key>
       <string>base</string>
@@ -2080,6 +2105,8 @@
       <string>mark</string>
       <key>ringcomb.uc</key>
       <string>mark</string>
+      <key>rupee</key>
+      <string>base</string>
       <key>s</key>
       <string>base</string>
       <key>s.sups</key>
@@ -2227,6 +2254,38 @@
       <key>uni045D</key>
       <string>base</string>
       <key>uni045D.BGR</key>
+      <string>base</string>
+      <key>uni0492</key>
+      <string>base</string>
+      <key>uni0493</key>
+      <string>base</string>
+      <key>uni049A</key>
+      <string>base</string>
+      <key>uni049B</key>
+      <string>base</string>
+      <key>uni04A2</key>
+      <string>base</string>
+      <key>uni04A3</key>
+      <string>base</string>
+      <key>uni04AE</key>
+      <string>base</string>
+      <key>uni04AF</key>
+      <string>base</string>
+      <key>uni04B0</key>
+      <string>base</string>
+      <key>uni04B1</key>
+      <string>base</string>
+      <key>uni04BA</key>
+      <string>base</string>
+      <key>uni04BB</key>
+      <string>base</string>
+      <key>uni04D8</key>
+      <string>base</string>
+      <key>uni04D9</key>
+      <string>base</string>
+      <key>uni04E8</key>
+      <string>base</string>
+      <key>uni04E9</key>
       <string>base</string>
       <key>uogonek</key>
       <string>base</string>
@@ -2935,6 +2994,8 @@
       <string>uni030A</string>
       <key>ringcomb.uc</key>
       <string>uni030A.uc</string>
+      <key>rupee</key>
+      <string>uni20A8</string>
       <key>s.sups</key>
       <string>uni02E2</string>
       <key>schwa</key>

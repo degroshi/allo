@@ -6,6 +6,8 @@
     <string>A_ogonek.glif</string>
     <key>Eng</key>
     <string>E_ng.glif</string>
+    <key>Sigma</key>
+    <string>S_igma.glif</string>
     <key>_part.bottom_lfthook</key>
     <string>_part.bottom_lfthook.glif</string>
     <key>afii10029</key>
@@ -24,5 +26,7 @@
     <string>ljecyrillic.glif</string>
     <key>ogonekcomb</key>
     <string>ogonekcomb.glif</string>
+    <key>uni04D8</key>
+    <string>uni04D_8.glif</string>
   </dict>
 </plist>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0492" format="2">
+  <advance width="1141"/>
+  <unicode hex="0492"/>
+  <anchor x="627" y="1490" name="top"/>
+  <anchor x="541" y="0" name="bottom"/>
+  <outline>
+    <component base="Ge-cy" xOffset="9"/>
+    <component base="crossbar_short.uc" xOffset="-9"/>
+  </outline>
+</glyph>

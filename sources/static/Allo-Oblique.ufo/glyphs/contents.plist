@@ -370,6 +370,8 @@
     <string>S_ha-cy.glif</string>
     <key>Shcha-cy</key>
     <string>S_hcha-cy.glif</string>
+    <key>Sigma</key>
+    <string>S_igma.glif</string>
     <key>Softsign-cy</key>
     <string>S_oftsign-cy.glif</string>
     <key>T</key>
@@ -448,6 +450,8 @@
     <string>W_grave.glif</string>
     <key>X</key>
     <string>X_.glif</string>
+    <key>Xi</key>
+    <string>X_i.glif</string>
     <key>Y</key>
     <string>Y_.glif</string>
     <key>Yacute</key>
@@ -1674,6 +1678,8 @@
     <string>ringcomb.glif</string>
     <key>ringcomb.uc</key>
     <string>ringcomb.uc.glif</string>
+    <key>rupee</key>
+    <string>rupee.glif</string>
     <key>s</key>
     <string>s.glif</string>
     <key>s.sups</key>
@@ -1908,6 +1914,38 @@
     <string>uni045D_.glif</string>
     <key>uni045D.BGR</key>
     <string>uni045D_.B_G_R_.glif</string>
+    <key>uni0492</key>
+    <string>uni0492.glif</string>
+    <key>uni0493</key>
+    <string>uni0493.glif</string>
+    <key>uni049A</key>
+    <string>uni049A_.glif</string>
+    <key>uni049B</key>
+    <string>uni049B_.glif</string>
+    <key>uni04A2</key>
+    <string>uni04A_2.glif</string>
+    <key>uni04A3</key>
+    <string>uni04A_3.glif</string>
+    <key>uni04AE</key>
+    <string>uni04A_E_.glif</string>
+    <key>uni04AF</key>
+    <string>uni04A_F_.glif</string>
+    <key>uni04B0</key>
+    <string>uni04B_0.glif</string>
+    <key>uni04B1</key>
+    <string>uni04B_1.glif</string>
+    <key>uni04BA</key>
+    <string>uni04B_A_.glif</string>
+    <key>uni04BB</key>
+    <string>uni04B_B_.glif</string>
+    <key>uni04D8</key>
+    <string>uni04D_8.glif</string>
+    <key>uni04D9</key>
+    <string>uni04D_9.glif</string>
+    <key>uni04E8</key>
+    <string>uni04E_8.glif</string>
+    <key>uni04E9</key>
+    <string>uni04E_9.glif</string>
     <key>uni058F</key>
     <string>uni058F_.glif</string>
     <key>uni060B</key>

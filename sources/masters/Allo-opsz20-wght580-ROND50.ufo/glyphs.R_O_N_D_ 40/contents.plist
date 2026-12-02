@@ -2,6 +2,8 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
   <dict>
+    <key>Sigma</key>
+    <string>S_igma.glif</string>
     <key>afii10029</key>
     <string>afii10029.glif</string>
     <key>afii10058</key>
@@ -10,5 +12,7 @@
     <string>elcyrillic.glif</string>
     <key>ljecyrillic</key>
     <string>ljecyrillic.glif</string>
+    <key>uni04D8</key>
+    <string>uni04D_8.glif</string>
   </dict>
 </plist>

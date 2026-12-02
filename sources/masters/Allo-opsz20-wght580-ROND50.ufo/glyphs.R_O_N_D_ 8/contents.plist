@@ -2,6 +2,8 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
   <dict>
+    <key>Sigma</key>
+    <string>S_igma.glif</string>
     <key>ampersand</key>
     <string>ampersand.glif</string>
     <key>anticlockwiseOpenCircleArrow</key>
@@ -42,6 +44,8 @@
     <string>t_t_t.glif</string>
     <key>tbar</key>
     <string>tbar.glif</string>
+    <key>uni04D8</key>
+    <string>uni04D_8.glif</string>
     <key>uni20BA</key>
     <string>uni20B_A_.glif</string>
     <key>upsilonlatin</key>

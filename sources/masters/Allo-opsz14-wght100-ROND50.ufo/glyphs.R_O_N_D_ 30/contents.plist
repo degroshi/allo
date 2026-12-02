@@ -14,6 +14,8 @@
     <string>I_ogonek.1.glif</string>
     <key>S</key>
     <string>S_.glif</string>
+    <key>Sigma</key>
+    <string>S_igma.glif</string>
     <key>Uogonek</key>
     <string>U_ogonek.glif</string>
     <key>_part.bottom_lfthook_uc</key>
@@ -210,6 +212,8 @@
     <string>two.sups.glif</string>
     <key>uni012F.ccmp</key>
     <string>uni012F_.ccmp.glif</string>
+    <key>uni04D8</key>
+    <string>uni04D_8.glif</string>
     <key>uni09F3</key>
     <string>uni09F_3.glif</string>
     <key>uogonek</key>
